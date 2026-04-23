@@ -36,3 +36,5 @@ Setup details are documented in [docs/preview-deployment.md](docs/preview-deploy
 ## Production promotion
 
 Use [docs/production-promotion-checklist.md](docs/production-promotion-checklist.md) before promoting preview-tested changes to production.
+
+Validation marker: trigger preview workflow on 2026-04-23 21:41:04+02:00.
